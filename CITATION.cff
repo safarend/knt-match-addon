@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If using this add-on, cite Alqahtani's 2016 thesis and identify this new implementation/version."
+title: "K-NT Matching Add-on"
+version: 0.1.0a1
+date-released: 2026-12-11
+authors:
+  - name: "K-NT Add-on contributors"
+preferred-citation:
+  type: thesis
+  title: "Automatic Alignment and Comparison of Petri Dish Images Containing Cell Colonies"
+  authors:
+    - family-names: Alqahtani
+      given-names: Safar A.
+  year: 2016
+  institution:
+    name: Massey University
+  url: "https://mro.massey.ac.nz/items/035cbcae-f6ff-4707-84d2-81cff469fe63"

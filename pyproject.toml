@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "knt-match-addon"
+version = "0.1.0a1"
+description = "K-NT neighbour-augmented triangle matching for existing point-registration workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.9"]
+license = {file = "LICENSE"}
+
+[tool.setuptools.packages.find]
+include = ["knt_match*"]
+
+[tool.setuptools.package-data]
+knt_match = ["include/*.hpp"]

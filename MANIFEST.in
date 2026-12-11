@@ -1,0 +1,6 @@
+include LICENSE README.md METHOD_NOTES.md TEST_REPORT.md CITATION.cff PUBLISHING.md
+recursive-include include *.hpp
+recursive-include knt_match *.hpp
+recursive-include tests *.py
+recursive-include examples *.py *.cpp
+recursive-include .github/workflows *.yml

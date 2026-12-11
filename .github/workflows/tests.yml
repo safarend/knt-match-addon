@@ -1,0 +1,17 @@
+name: Test K-NT add-on
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install .
+      - run: python -m unittest discover -s tests -v
+      - run: python examples/switch_backend.py
+      - run: g++ -std=c++14 -Wall -Wextra -pedantic -I include examples/cpp_adapter.cpp -o /tmp/cpp_adapter && /tmp/cpp_adapter
