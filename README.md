@@ -1,5 +1,9 @@
 # K-NT Matching Add-on · 0.1.0a1
 
+[![PyPI 0.1.0a1](https://img.shields.io/badge/PyPI-0.1.0a1-blue)](https://pypi.org/project/knt-match-addon/0.1.0a1/)
+
+**Available on [PyPI](https://pypi.org/project/knt-match-addon/0.1.0a1/) and [GitHub Releases](https://github.com/safarend/knt-match-addon/releases/tag/v0.1.0a1).**
+
 **Give users of Groth/Valdes-style point matching a K-NT option without replacing their image detection or RANSAC stage.** This is a new implementation of the documented method in Safar A. Alqahtani’s 2016 thesis, not a repackaging of the complete original C++ application.
 
 Included:
@@ -14,13 +18,20 @@ Included:
 
 ## Install
 
-Python 3.10+; NumPy 1.23+ and SciPy 1.9+.
+Python 3.10+; NumPy 1.23+ and SciPy 1.9+. Use a virtual environment for your own project.
+
+Install the published alpha from **[PyPI](https://pypi.org/project/knt-match-addon/0.1.0a1/)**:
 
 ```bash
-python -m pip install ./knt_match_addon-0.1.0a1-py3-none-any.whl
+python -m pip install knt-match-addon==0.1.0a1
 ```
 
-Or unzip the source distribution and run `python -m pip install .` in its root. This package has **not** been uploaded to PyPI; `pip install knt-match-addon` by name is not the release route provided here. Use a virtual environment for your own project.
+The version is pinned because this is a pre-release. The distribution name is
+`knt-match-addon`; import it as `knt_match`.
+
+Alternatively, download the wheel/source from [GitHub Releases](https://github.com/safarend/knt-match-addon/releases/tag/v0.1.0a1).
+For future release automation see [PUBLISHING.md](PUBLISHING.md). Original dataset
+accuracy has not been reproduced by this add-on; retain downstream geometric validation.
 
 ## A. Replace only the point-matching stage
 
